@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+  "seal": "OMEGA-000001581",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T17:40:13Z",
+  "sealed_merkle_root": "b5a508963fd0a57a09ca98857553ca7cc1d288b95e643b791621f99939553801",
+  "root_matches": true,
+  "study_verdict": "LIVE_LLM_TRINITY_WITNESS_RSI_SUPPORTED"
+ }
+]

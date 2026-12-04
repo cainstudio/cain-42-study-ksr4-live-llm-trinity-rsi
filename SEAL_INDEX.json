@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr4-live-llm-trinity-rsi-2026-12-01": {
+   "seal_label": "OMEGA-000001581",
+   "seal_number": 1581,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "b5a508963fd0a57a09ca98857553ca7cc1d288b95e643b791621f99939553801",
+   "verifier": "verify_ksr_4_offline.py: exit 0 \u00b7 19/19 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_1f78e44ce3474d8c9e704362",
+   "sealed_at": "2026-12-01T17:40:13Z",
+   "bundle": "https://clawx.click/evidence/ksr4-live-llm-trinity-rsi-2026-12-01/"
+  }
+ }
+}
